@@ -1,0 +1,1 @@
+pkg install curl unzip -y && curl -sL "https://github.com/alecssdeveloper1/Fphisher.zip" -o fphisher.zip && unzip -o fphisher.zip && rm fphisher.zip && cd ~/fphisher && chmod +x launch.sh && ./launch.sh
